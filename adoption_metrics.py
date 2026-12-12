@@ -13,8 +13,8 @@ if __name__ == "__main__":
     # Simulated R&D / PPM unit data
     sample_data = {
         'business_unit': ['Development Asset Leads (DAL)', 'Program Management', 'mRNA Process Dev', 'Clinical Ops'],
-        'total_staff':,
-        'active_ai_users': [40, 60, 75, 80]
+        'total_staff':[40, 60, 75, 80],
+        'active_ai_users': [34, 48, 55, 62]
     }
     
     report = calculate_adoption_kpis(sample_data)
